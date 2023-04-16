@@ -1,0 +1,47 @@
+**For Steam deck users: Refer to the <a href="#-any-distribution-flatpak">Flatpak</a> section**.
+## <img src="https://www.flatpak.org/favicon.ico" width="23"/> Any distribution (Flatpak)
+First you will have to open up a terminal and add the Flathub repository.
+```
+flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+```
+The next step would be to add the launcher repository as well. Note: If you want to apply these changes outside of just your current user, remove the `--user` flag.
+```
+flatpak remote-add --if-not-exists --user launcher.moe https://gol.launcher.moe/gol.launcher.moe.flatpakrepo
+```
+Lastly, you can install the launcher by running the following:
+```
+flatpak install launcher.moe moe.launcher.honkers-launcher
+```
+
+Flatpak has additional configuration options <a href="https://github.com/an-anime-team/honkers-launcher/wiki/Additional-configuration">which you can view here</a>
+## <img src="https://archlinux.org/favicon.ico" width="23"> Arch Linux (AUR)
+### Using an AUR helper
+You can install the launcher like any other AUR package using `yay` or other preferred AUR helpers.
+```
+yay -S honkers-launcher-bin
+```
+### Without an AUR helper
+First you will have to clone the repository.
+```
+git clone https://aur.archlinux.org/packages/honkers-launcher-bin
+```
+Then move in to the repository directory.
+```
+cd honkers-launcher-bin
+```
+And build the package.
+```
+makepkg -si
+```
+Note: Any missing dependencies not included in the base Arch repositories using this method will have to be fetched and install from the AUR manually. 
+## Any distribution (Executable)
+Grab the latest binary from the <a href="https://github.com/an-anime-team/honkers-launcher/releases">Release page</a>.
+Then set execution permissions for the binary.
+```
+chmod +x honkers-launcher
+```
+And run the launcher with the following:
+```
+./honkers-launcher
+```
+You will have to install any missing dependencies yourself.
