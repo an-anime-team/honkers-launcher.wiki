@@ -34,6 +34,20 @@ And build the package.
 makepkg -si
 ```
 Note: Any missing dependencies not included in the base Arch repositories using this method will have to be fetched and install from the AUR manually. 
+## <img src="https://gentoo.org/favicon.ico" width="23"> Gentoo Linux (Ebuild)
+Make sure that `app-eselect/eselect-repository` and `dev-vcs/git` is installed.
+After that add the launcher's overlay.
+```
+eselect repository add an-anime-team git https://github.com/an-anime-team/aagl-ebuilds.git
+```
+And sync the repository.
+```
+emaint sync -r an-anime-team
+```
+Finally, emerge the launcher by running:
+```
+emerge --ask games-misc/honkers-launcher
+```
 ## Any distribution (Executable)
 Grab the latest binary from the <a href="https://github.com/an-anime-team/honkers-launcher/releases">Release page</a>.
 Then set execution permissions for the binary.
