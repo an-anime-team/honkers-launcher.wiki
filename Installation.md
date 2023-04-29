@@ -34,6 +34,24 @@ And build the package.
 makepkg -si
 ```
 Note: Any missing dependencies not included in the base Arch repositories using this method will have to be fetched and install from the AUR manually. 
+## <img src="https://getfedora.org/favicon.ico" width="23"> Fedora (RPM)
+Users of Fedora Rawhide will have to add this repository
+```
+sudo dnf config-manager --add-repo https://download.opensuse.org/repositories/home:Maroxy:AAT-Apps/Fedora_Rawhide/home:Maroxy:AAT-Apps.repo
+```
+Lastly, the launcher can be installed by running the following:
+```
+sudo dnf install honkers-launcher
+```
+## <img src="https://opensuse.org/favicon.ico" width="23"> openSUSE Tumbleweed (RPM)
+First you will need to add the launcher repository by running the following.
+```
+sudo zypper ar -f https://download.opensuse.org/repositories/home:Maroxy:AAT-Apps/openSUSE_Tumbleweed/home:Maroxy:AAT-Apps.repo aatrepo
+```
+Then you can install the launcher with the following command:
+```
+sudo zypper install honkers-launcher
+```
 ## <img src="https://gentoo.org/favicon.ico" width="23"> Gentoo Linux (Ebuild)
 Make sure that `app-eselect/eselect-repository` and `dev-vcs/git` is installed.
 After that add the launcher's overlay.
