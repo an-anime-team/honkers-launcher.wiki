@@ -23,7 +23,7 @@ yay -S honkers-launcher-bin
 ### Without an AUR helper
 First you will have to clone the repository.
 ```
-git clone https://aur.archlinux.org/packages/honkers-launcher-bin
+git clone https://aur.archlinux.org/honkers-launcher-bin.git
 ```
 Then move in to the repository directory.
 ```
