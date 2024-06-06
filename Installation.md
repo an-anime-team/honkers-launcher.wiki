@@ -79,7 +79,13 @@ sudo dnf install honkers-launcher
 First you will need to add the launcher repository by running the following.
 
 ```
-sudo zypper ar -f https://download.opensuse.org/repositories/home:Maroxy:AAT-Apps/openSUSE_Tumbleweed/home:Maroxy:AAT-Apps.repo aatrepo
+sudo zypper ar -f https://download.opensuse.org/repositories/home:/Maroxy:/AAT-Apps/openSUSE_Tumbleweed aatrepo
+```
+
+Or for slowroll:
+
+```
+sudo zypper ar -f https://download.opensuse.org/repositories/home:/Maroxy:/AAT-Apps/openSUSE_Slowroll aatrepo
 ```
 
 Then you can install the launcher with the following command:
